@@ -1,0 +1,34 @@
+/home/fengluo/.local/lib/python3.9/site-packages/pandas/core/computation/expressions.py:21: UserWarning: Pandas requires version '2.8.4' or newer of 'numexpr' (version '2.7.3' currently installed).
+  from pandas.core.computation.check import NUMEXPR_INSTALLED
+/home/fengluo/.local/lib/python3.9/site-packages/pandas/core/arrays/masked.py:61: UserWarning: Pandas requires version '1.3.6' or newer of 'bottleneck' (version '1.3.2' currently installed).
+  from pandas.core import (
+
+Analyzing Init Code of: Example
+-----------------------------------------
+
+Optimizing Example_initial_block_0_0... Timeout:4
+Optimizing Example_initial_block_1_0... Timeout:2
+Optimizing Example_initial_block_2_0... Timeout:2
+Optimizing Example_initial_block_2_1... Timeout:2
+
+Analyzing Runtime Code of: Example
+-----------------------------------------
+
+Optimizing Example_run_code_of_0_block_0_0... Timeout:4
+Optimizing Example_run_code_of_0_block_1_0... Timeout:2
+Optimizing Example_run_code_of_0_block_2_0... Timeout:2
+Optimizing Example_run_code_of_0_block_3_0... Timeout:2
+Optimizing Example_run_code_of_0_block_4_0... Timeout:2
+Optimizing Example_run_code_of_0_block_5_0... Timeout:8
+Optimizing Example_run_code_of_0_block_6_0... Timeout:2
+Optimizing Example_run_code_of_0_block_7_0... Timeout:6
+Optimizing Example_run_code_of_0_block_8_0... Timeout:2
+Optimizing Example_run_code_of_0_block_9_0... Timeout:4
+Optimizing Example_run_code_of_0_block_10_0... Timeout:4
+
+Optimized code stored in results/comparison_20260617_013938/0x7e75b45a32f5ff934518c12ed7d5dea4b71d5a21_Example_classical_optimized.json_solc
+Optimality results stored in results/comparison_20260617_013938/0x7e75b45a32f5ff934518c12ed7d5dea4b71d5a21_Example_classical.csv
+Initial length cost: 150
+Initial gas cost: 458
+Initial size cost: 212
+Non-search time: 0.24 s

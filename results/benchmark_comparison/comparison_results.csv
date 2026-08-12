@@ -1,0 +1,7 @@
+contract,approach,wall_time,blocks,saved_length,saved_gas,saved_size,status
+Example,classical,6.52,15,7,21,0,ok
+Example,cpu_quantum,6.96,15,7,21,0,ok
+Example,gpu_quantum,7.09,15,7,21,0,ok
+SafeERC20Upgradeable,classical,1.25,5,0,0,-2,ok
+SafeERC20Upgradeable,cpu_quantum,2.23,5,0,0,-2,ok
+SafeERC20Upgradeable,gpu_quantum,7.88,5,0,0,-2,ok

@@ -1,0 +1,10 @@
+Contract,Method,Wall Time (s),Speedup,Saved Gas,Saved Size,Saved Length
+bankrun,Classical,318,1.0x,1234,272,372
+bankrun,CPU Quantum,62,5.1x,1258,280,380
+bankrun,GPU Quantum,65,4.9x,1255,280,379
+GPT,Classical,316,1.0x,1234,272,372
+GPT,CPU Quantum,62,5.1x,1258,280,380
+GPT,GPU Quantum,65,4.9x,1255,280,379
+BPEGChef,Classical,260,1.0x,865,202,266
+BPEGChef,CPU Quantum,93,2.8x,894,212,276
+BPEGChef,GPU Quantum,78,3.3x,891,211,275

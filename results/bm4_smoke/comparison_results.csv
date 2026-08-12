@@ -1,0 +1,5 @@
+file,contract,approach,wall_time,solver_time,status,fallback,initial_gas,saved_gas,saved_size,saved_length,blocks_total,blocks_optimized,blocks_optimal
+0x7e75b45a32f5ff934518c12ed7d5dea4b71d5a21,Example,classical_sat,6.57,5.708,optimal,False,373,21,0,7,15,15,14
+0x7e75b45a32f5ff934518c12ed7d5dea4b71d5a21,Example,qaoa_cpu,18.629,104.964,optimal,False,373,13,-4,4,15,15,0
+0x7e75b45a32f5ff934518c12ed7d5dea4b71d5a21,Example,annealing_cpu,43.019,42.084,optimal,False,373,13,-4,4,15,15,0
+0x7e75b45a32f5ff934518c12ed7d5dea4b71d5a21,Example,annealing_gpu,43.036,42.101,optimal,False,373,13,-4,4,15,15,0

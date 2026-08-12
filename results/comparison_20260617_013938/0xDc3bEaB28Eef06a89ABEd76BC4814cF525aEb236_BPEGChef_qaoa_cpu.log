@@ -1,0 +1,283 @@
+/home/fengluo/.local/lib/python3.9/site-packages/pandas/core/computation/expressions.py:21: UserWarning: Pandas requires version '2.8.4' or newer of 'numexpr' (version '2.7.3' currently installed).
+  from pandas.core.computation.check import NUMEXPR_INSTALLED
+/home/fengluo/.local/lib/python3.9/site-packages/pandas/core/arrays/masked.py:61: UserWarning: Pandas requires version '1.3.6' or newer of 'bottleneck' (version '1.3.2' currently installed).
+  from pandas.core import (
+
+Analyzing Init Code of: BPEGChef
+-----------------------------------------
+
+Optimizing BPEGChef_initial_block_0_0... Timeout:4
+'x264'
+Optimizing BPEGChef_initial_block_1_0... Timeout:2
+'x23'
+Optimizing BPEGChef_initial_block_2_0... Timeout:2
+'x181'
+Optimizing BPEGChef_initial_block_2_1... Timeout:2
+'x7'
+
+Analyzing Runtime Code of: BPEGChef
+-----------------------------------------
+
+Optimizing BPEGChef_run_code_of_0_block_0_0... Timeout:4
+'x264'
+Optimizing BPEGChef_run_code_of_0_block_1_0... Timeout:2
+'x23'
+Optimizing BPEGChef_run_code_of_0_block_2_0... Timeout:2
+'x175'
+Optimizing BPEGChef_run_code_of_0_block_3_0... Timeout:2
+'x457'
+Optimizing BPEGChef_run_code_of_0_block_4_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_5_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_6_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_7_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_8_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_9_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_10_0... Timeout:2
+'x23'
+Optimizing BPEGChef_run_code_of_0_block_11_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_12_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_13_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_14_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_15_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_16_0... Timeout:2
+'x23'
+Optimizing BPEGChef_run_code_of_0_block_17_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_18_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_19_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_20_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_21_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_22_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_23_0... Timeout:2
+'x23'
+Optimizing BPEGChef_run_code_of_0_block_24_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_25_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_26_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_27_0... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_28_0... Timeout:2
+'x23'
+Optimizing BPEGChef_run_code_of_0_block_29_0... Timeout:2
+'x21'
+Optimizing BPEGChef_run_code_of_0_block_30_0... Timeout:4
+'x257'
+Optimizing BPEGChef_run_code_of_0_block_31_0... Timeout:2
+'x178'
+Optimizing BPEGChef_run_code_of_0_block_32_0... Timeout:2
+'x259'
+Optimizing BPEGChef_run_code_of_0_block_33_0... Timeout:2
+'x7'
+Optimizing BPEGChef_run_code_of_0_block_35_0... Timeout:2
+'x259'
+Optimizing BPEGChef_run_code_of_0_block_36_0... Timeout:2
+'x7'
+Optimizing BPEGChef_run_code_of_0_block_37_0... Timeout:16
+Optimizing BPEGChef_run_code_of_0_block_38_0... Timeout:2
+'x259'
+Optimizing BPEGChef_run_code_of_0_block_39_0... Timeout:2
+'x7'
+Optimizing BPEGChef_run_code_of_0_block_40_0... Timeout:2
+'x259'
+Optimizing BPEGChef_run_code_of_0_block_41_0... Timeout:2
+'x7'
+Optimizing BPEGChef_run_code_of_0_block_42_0... Timeout:2
+'x259'
+Optimizing BPEGChef_run_code_of_0_block_43_0... Timeout:2
+'x7'
+Optimizing BPEGChef_run_code_of_0_block_44_0... Timeout:2
+'x259'
+Optimizing BPEGChef_run_code_of_0_block_45_0... Timeout:2
+'x7'
+Optimizing BPEGChef_run_code_of_0_block_46_0... Timeout:2
+'x259'
+Optimizing BPEGChef_run_code_of_0_block_47_0... Timeout:2
+'x7'
+Optimizing BPEGChef_run_code_of_0_block_48_0... Timeout:2
+'x259'
+Optimizing BPEGChef_run_code_of_0_block_49_0... Timeout:2
+'x7'
+Optimizing BPEGChef_run_code_of_0_block_50_0... Timeout:2
+'x31'
+Optimizing BPEGChef_run_code_of_0_block_51_0... Timeout:2
+'x31'
+Optimizing BPEGChef_run_code_of_0_block_52_0... Timeout:2
+'x31'
+Optimizing BPEGChef_run_code_of_0_block_53_0... Timeout:2
+'x105'
+Optimizing BPEGChef_run_code_of_0_block_54_0... Timeout:4
+'x2302'
+Optimizing BPEGChef_run_code_of_0_block_55_0... Timeout:2
+'x259'
+Optimizing BPEGChef_run_code_of_0_block_56_0... Timeout:2
+'x7'
+Optimizing BPEGChef_run_code_of_0_block_57_0... Timeout:2
+'x259'
+Optimizing BPEGChef_run_code_of_0_block_58_0... Timeout:2
+'x7'
+Optimizing BPEGChef_run_code_of_0_block_59_0... Timeout:2
+'x259'
+Optimizing BPEGChef_run_code_of_0_block_60_0... Timeout:10
+'x6443'
+Optimizing BPEGChef_run_code_of_0_block_61_0... Timeout:8
+'x2491'
+Optimizing BPEGChef_run_code_of_0_block_62_0... Timeout:2
+'x259'
+Optimizing BPEGChef_run_code_of_0_block_63_0... Timeout:2
+'x7'
+Optimizing BPEGChef_run_code_of_0_block_64_0... Timeout:2
+'x259'
+Optimizing BPEGChef_run_code_of_0_block_65_0... Timeout:2
+'x7'
+Optimizing BPEGChef_run_code_of_0_block_66_0... Timeout:2
+'x188'
+Optimizing BPEGChef_run_code_of_0_block_67_0... Timeout:2
+'x842'
+Optimizing BPEGChef_run_code_of_0_block_68_0... Timeout:2
+'x31'
+Optimizing BPEGChef_run_code_of_0_block_69_0... Timeout:12
+Optimizing BPEGChef_run_code_of_0_block_70_0... Timeout:10
+'x5100'
+Optimizing BPEGChef_run_code_of_0_block_71_0... Timeout:2
+'x178'
+Optimizing BPEGChef_run_code_of_0_block_72_0... Timeout:2
+'x1270'
+Optimizing BPEGChef_run_code_of_0_block_73_0... Timeout:2
+'x105'
+Optimizing BPEGChef_run_code_of_0_block_74_0... Timeout:10
+'x6128'
+Optimizing BPEGChef_run_code_of_0_block_75_0... Timeout:2
+Optimizing BPEGChef_run_code_of_0_block_76_0... Timeout:2
+'x51'
+Optimizing BPEGChef_run_code_of_0_block_77_0... Timeout:2
+'x1611'
+Optimizing BPEGChef_run_code_of_0_block_78_0... Timeout:2
+'x1043'
+Optimizing BPEGChef_run_code_of_0_block_79_0... Timeout:4
+'x3177'
+Optimizing BPEGChef_run_code_of_0_block_80_0... Timeout:2
+'x184'
+Optimizing BPEGChef_run_code_of_0_block_81_0... Timeout:4
+Optimizing BPEGChef_run_code_of_0_block_82_0... Timeout:2
+Optimizing BPEGChef_run_code_of_0_block_83_0... Timeout:2
+'x1158'
+Optimizing BPEGChef_run_code_of_0_block_84_0... Timeout:6
+Optimizing BPEGChef_run_code_of_0_block_84_1... Timeout:4
+Optimizing BPEGChef_run_code_of_0_block_85_0... Timeout:2
+'x178'
+Optimizing BPEGChef_run_code_of_0_block_85_1... Timeout:2
+'x547'
+Optimizing BPEGChef_run_code_of_0_block_86_0... Timeout:2
+'x360'
+Optimizing BPEGChef_run_code_of_0_block_87_0... Timeout:2
+'x23'
+Optimizing BPEGChef_run_code_of_0_block_88_0... Timeout:4
+Optimizing BPEGChef_run_code_of_0_block_89_0... Timeout:2
+'x138'
+Optimizing BPEGChef_run_code_of_0_block_90_0... Timeout:2
+'x682'
+Optimizing BPEGChef_run_code_of_0_block_91_0... Timeout:2
+'x31'
+Optimizing BPEGChef_run_code_of_0_block_92_0... Timeout:12
+Optimizing BPEGChef_run_code_of_0_block_93_0... Timeout:2
+'x105'
+Optimizing BPEGChef_run_code_of_0_block_94_0... Timeout:10
+'x6128'
+Optimizing BPEGChef_run_code_of_0_block_95_0... Timeout:2
+Optimizing BPEGChef_run_code_of_0_block_96_0... Timeout:2
+'x1611'
+Optimizing BPEGChef_run_code_of_0_block_97_0... Timeout:4
+'x914'
+Optimizing BPEGChef_run_code_of_0_block_98_0... Timeout:2
+Optimizing BPEGChef_run_code_of_0_block_99_0... Timeout:4
+Optimizing BPEGChef_run_code_of_0_block_100_0... Timeout:2
+'x178'
+Optimizing BPEGChef_run_code_of_0_block_100_1... Timeout:2
+'x367'
+Optimizing BPEGChef_run_code_of_0_block_101_0... Timeout:2
+'x682'
+Optimizing BPEGChef_run_code_of_0_block_102_0... Timeout:2
+'x31'
+Optimizing BPEGChef_run_code_of_0_block_103_0... Timeout:12
+Optimizing BPEGChef_run_code_of_0_block_104_0... Timeout:2
+'x753'
+Optimizing BPEGChef_run_code_of_0_block_105_0... Timeout:6
+Optimizing BPEGChef_run_code_of_0_block_105_1... Timeout:6
+'x937'
+Optimizing BPEGChef_run_code_of_0_block_106_0... Timeout:2
+'x31'
+Optimizing BPEGChef_run_code_of_0_block_107_0... Timeout:2
+'x73'
+Optimizing BPEGChef_run_code_of_0_block_108_0... Timeout:2
+'x312'
+Optimizing BPEGChef_run_code_of_0_block_109_0... Timeout:2
+'x1117'
+Optimizing BPEGChef_run_code_of_0_block_110_0... Timeout:2
+'x31'
+Optimizing BPEGChef_run_code_of_0_block_111_0... Timeout:6
+Optimizing BPEGChef_run_code_of_0_block_112_0... Timeout:2
+'x31'
+Optimizing BPEGChef_run_code_of_0_block_113_0... Timeout:6
+Optimizing BPEGChef_run_code_of_0_block_114_0... Timeout:2
+'x31'
+Optimizing BPEGChef_run_code_of_0_block_115_0... Timeout:6
+'x5165'
+Optimizing BPEGChef_run_code_of_0_block_116_0... Timeout:2
+'x31'
+Optimizing BPEGChef_run_code_of_0_block_117_0... Timeout:2
+'x1009'
+Optimizing BPEGChef_run_code_of_0_block_118_0... Timeout:12
+'x9104'
+Optimizing BPEGChef_run_code_of_0_block_119_0... Timeout:2
+'x831'
+Optimizing BPEGChef_run_code_of_0_block_120_0... Timeout:12
+'x9104'
+Optimizing BPEGChef_run_code_of_0_block_121_0... Timeout:2
+Optimizing BPEGChef_run_code_of_0_block_122_0... Timeout:8
+Optimizing BPEGChef_run_code_of_0_block_122_2... Timeout:2
+'x120'
+Optimizing BPEGChef_run_code_of_0_block_123_0... Timeout:2
+'x60'
+Optimizing BPEGChef_run_code_of_0_block_123_1... Timeout:2
+'x30'
+Optimizing BPEGChef_run_code_of_0_block_124_0... Timeout:4
+Optimizing BPEGChef_run_code_of_0_block_125_0... Timeout:36
+Optimizing BPEGChef_run_code_of_0_block_126_0... Timeout:2
+'x540'
+Optimizing BPEGChef_run_code_of_0_block_127_0... Timeout:2
+'x31'
+Optimizing BPEGChef_run_code_of_0_block_128_0... Timeout:4
+'x3340'
+Optimizing BPEGChef_run_code_of_0_block_129_0... Timeout:2
+'x26'
+Optimizing BPEGChef_run_code_of_0_block_130_0... Timeout:2
+'x529'
+Optimizing BPEGChef_run_code_of_0_block_131_0... Timeout:4
+'x407'
+Optimizing BPEGChef_run_code_of_0_block_132_0... Timeout:2
+'x825'
+Optimizing BPEGChef_run_code_of_0_block_133_0... Timeout:2
+'x1908'
+Optimizing BPEGChef_run_code_of_0_block_134_0... Timeout:2
+'x1230'
+Optimizing BPEGChef_run_code_of_0_block_135_0... Timeout:2
+'x844'
+Optimizing BPEGChef_run_code_of_0_block_136_0... Timeout:12

@@ -1,0 +1,7 @@
+file,contract,approach,wall_time,saved_gas,saved_size,saved_length,solver_time,blocks_total,blocks_optimized,status
+0x7e75b45a32f5ff934518c12ed7d5dea4b71d5a21,Example,classical,6.735,21,0,7,5.809,15,15,ok
+0x7e75b45a32f5ff934518c12ed7d5dea4b71d5a21,Example,qaoa_cpu,18.338,13,-4,4,104.469,15,15,ok
+0x7e75b45a32f5ff934518c12ed7d5dea4b71d5a21,Example,qaoa_gpu,18.227,13,-4,4,104.652,15,15,ok
+0x7e75b45a32f5ff934518c12ed7d5dea4b71d5a21,Example,anneal_cpu,43.008,13,-4,4,42.082,15,15,ok
+0x7e75b45a32f5ff934518c12ed7d5dea4b71d5a21,Example,anneal_gpu,42.974,13,-4,4,42.077,15,15,ok
+0xDc3bEaB28Eef06a89ABEd76BC4814cF525aEb236,BPEGChef,classical,261.797,862,201,265,255.641,306,306,ok

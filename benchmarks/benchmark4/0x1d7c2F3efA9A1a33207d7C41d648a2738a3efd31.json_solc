@@ -1,0 +1,1875 @@
+{
+  "contracts":
+  {
+    "/tmp/tmpc949s5w0:Licks":
+    {
+      "asm":
+      {
+        ".code":
+        [
+          {
+            "begin": 63,
+            "end": 766,
+            "name": "PUSH",
+            "source": 0,
+            "value": "80"
+          },
+          {
+            "begin": 63,
+            "end": 766,
+            "name": "PUSH",
+            "source": 0,
+            "value": "40"
+          },
+          {
+            "begin": 63,
+            "end": 766,
+            "name": "MSTORE",
+            "source": 0
+          },
+          {
+            "begin": 154,
+            "end": 204,
+            "name": "CALLVALUE",
+            "source": 0
+          },
+          {
+            "begin": 154,
+            "end": 204,
+            "name": "DUP1",
+            "source": 0
+          },
+          {
+            "begin": 154,
+            "end": 204,
+            "name": "ISZERO",
+            "source": 0
+          },
+          {
+            "begin": 154,
+            "end": 204,
+            "name": "PUSH [tag]",
+            "source": 0,
+            "value": "1"
+          },
+          {
+            "begin": 154,
+            "end": 204,
+            "name": "JUMPI",
+            "source": 0
+          },
+          {
+            "begin": 154,
+            "end": 204,
+            "name": "PUSH",
+            "source": 0,
+            "value": "0"
+          },
+          {
+            "begin": 154,
+            "end": 204,
+            "name": "DUP1",
+            "source": 0
+          },
+          {
+            "begin": 154,
+            "end": 204,
+            "name": "REVERT",
+            "source": 0
+          },
+          {
+            "begin": 154,
+            "end": 204,
+            "name": "tag",
+            "source": 0,
+            "value": "1"
+          },
+          {
+            "begin": 154,
+            "end": 204,
+            "name": "JUMPDEST",
+            "source": 0
+          },
+          {
+            "begin": -1,
+            "end": -1,
+            "name": "POP",
+            "source": -1
+          },
+          {
+            "begin": 178,
+            "end": 183,
+            "name": "PUSH",
+            "source": 0,
+            "value": "0"
+          },
+          {
+            "begin": 178,
+            "end": 196,
+            "name": "DUP1",
+            "source": 0
+          },
+          {
+            "begin": 178,
+            "end": 196,
+            "name": "SLOAD",
+            "source": 0
+          },
+          {
+            "begin": -1,
+            "end": -1,
+            "name": "PUSH",
+            "source": -1,
+            "value": "1"
+          },
+          {
+            "begin": -1,
+            "end": -1,
+            "name": "PUSH",
+            "source": -1,
+            "value": "1"
+          },
+          {
+            "begin": -1,
+            "end": -1,
+            "name": "PUSH",
+            "source": -1,
+            "value": "A0"
+          },
+          {
+            "begin": -1,
+            "end": -1,
+            "name": "SHL",
+            "source": -1
+          },
+          {
+            "begin": -1,
+            "end": -1,
+            "name": "SUB",
+            "source": -1
+          },
+          {
+            "begin": -1,
+            "end": -1,
+            "name": "NOT",
+            "source": -1
+          },
+          {
+            "begin": 178,
+            "end": 196,
+            "name": "AND",
+            "source": 0
+          },
+          {
+            "begin": 186,
+            "end": 196,
+            "name": "CALLER",
+            "source": 0
+          },
+          {
+            "begin": 178,
+            "end": 196,
+            "name": "OR",
+            "source": 0
+          },
+          {
+            "begin": 178,
+            "end": 196,
+            "name": "SWAP1",
+            "source": 0
+          },
+          {
+            "begin": 178,
+            "end": 196,
+            "name": "SSTORE",
+            "source": 0
+          },
+          {
+            "begin": 63,
+            "end": 766,
+            "name": "PUSH #[$]",
+            "source": 0,
+            "value": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "begin": 63,
+            "end": 766,
+            "name": "DUP1",
+            "source": 0
+          },
+          {
+            "begin": 63,
+            "end": 766,
+            "name": "PUSH [$]",
+            "source": 0,
+            "value": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "begin": 63,
+            "end": 766,
+            "name": "PUSH",
+            "source": 0,
+            "value": "0"
+          },
+          {
+            "begin": 63,
+            "end": 766,
+            "name": "CODECOPY",
+            "source": 0
+          },
+          {
+            "begin": 63,
+            "end": 766,
+            "name": "PUSH",
+            "source": 0,
+            "value": "0"
+          },
+          {
+            "begin": 63,
+            "end": 766,
+            "name": "RETURN",
+            "source": 0
+          }
+        ],
+        ".data":
+        {
+          "0":
+          {
+            ".auxdata": "a2646970667358221220abdf089b5fca67bac86a054af7e25259bbafbcd9bf9f7a1a3a2a5123f3ed18d564736f6c63430008130033",
+            ".code":
+            [
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "PUSH",
+                "source": 0,
+                "value": "80"
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "PUSH",
+                "source": 0,
+                "value": "40"
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "MSTORE",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "PUSH",
+                "source": 0,
+                "value": "4"
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "CALLDATASIZE",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "LT",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "PUSH [tag]",
+                "source": 0,
+                "value": "1"
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "JUMPI",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "PUSH",
+                "source": 0,
+                "value": "0"
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "CALLDATALOAD",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "PUSH",
+                "source": 0,
+                "value": "E0"
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "SHR",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "DUP1",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "PUSH",
+                "source": 0,
+                "value": "34C73884"
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "EQ",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "PUSH [tag]",
+                "source": 0,
+                "value": "2"
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "JUMPI",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "DUP1",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "PUSH",
+                "source": 0,
+                "value": "5FD8C710"
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "EQ",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "PUSH [tag]",
+                "source": 0,
+                "value": "3"
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "JUMPI",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "DUP1",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "PUSH",
+                "source": 0,
+                "value": "893D20E8"
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "EQ",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "PUSH [tag]",
+                "source": 0,
+                "value": "4"
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "JUMPI",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "DUP1",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "PUSH",
+                "source": 0,
+                "value": "B9A9D3D0"
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "EQ",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "PUSH [tag]",
+                "source": 0,
+                "value": "2"
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "JUMPI",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "DUP1",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "PUSH",
+                "source": 0,
+                "value": "F6C4EE77"
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "EQ",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "PUSH [tag]",
+                "source": 0,
+                "value": "2"
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "JUMPI",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "tag",
+                "source": 0,
+                "value": "1"
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "JUMPDEST",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "PUSH",
+                "source": 0,
+                "value": "0"
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "DUP1",
+                "source": 0
+              },
+              {
+                "begin": 63,
+                "end": 766,
+                "name": "REVERT",
+                "source": 0
+              },
+              {
+                "begin": 614,
+                "end": 653,
+                "name": "tag",
+                "source": 0,
+                "value": "2"
+              },
+              {
+                "begin": 614,
+                "end": 653,
+                "name": "JUMPDEST",
+                "source": 0
+              },
+              {
+                "begin": 614,
+                "end": 653,
+                "name": "STOP",
+                "source": 0
+              },
+              {
+                "begin": 431,
+                "end": 606,
+                "name": "tag",
+                "source": 0,
+                "value": "3"
+              },
+              {
+                "begin": 431,
+                "end": 606,
+                "name": "JUMPDEST",
+                "source": 0
+              },
+              {
+                "begin": 431,
+                "end": 606,
+                "name": "CALLVALUE",
+                "source": 0
+              },
+              {
+                "begin": 431,
+                "end": 606,
+                "name": "DUP1",
+                "source": 0
+              },
+              {
+                "begin": 431,
+                "end": 606,
+                "name": "ISZERO",
+                "source": 0
+              },
+              {
+                "begin": 431,
+                "end": 606,
+                "name": "PUSH [tag]",
+                "source": 0,
+                "value": "9"
+              },
+              {
+                "begin": 431,
+                "end": 606,
+                "name": "JUMPI",
+                "source": 0
+              },
+              {
+                "begin": 431,
+                "end": 606,
+                "name": "PUSH",
+                "source": 0,
+                "value": "0"
+              },
+              {
+                "begin": 431,
+                "end": 606,
+                "name": "DUP1",
+                "source": 0
+              },
+              {
+                "begin": 431,
+                "end": 606,
+                "name": "REVERT",
+                "source": 0
+              },
+              {
+                "begin": 431,
+                "end": 606,
+                "name": "tag",
+                "source": 0,
+                "value": "9"
+              },
+              {
+                "begin": 431,
+                "end": 606,
+                "name": "JUMPDEST",
+                "source": 0
+              },
+              {
+                "begin": 431,
+                "end": 606,
+                "name": "POP",
+                "source": 0
+              },
+              {
+                "begin": 431,
+                "end": 606,
+                "name": "PUSH [tag]",
+                "source": 0,
+                "value": "2"
+              },
+              {
+                "begin": 431,
+                "end": 606,
+                "name": "PUSH [tag]",
+                "source": 0,
+                "value": "11"
+              },
+              {
+                "begin": 431,
+                "end": 606,
+                "jumpType": "[in]",
+                "name": "JUMP",
+                "source": 0
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "tag",
+                "source": 0,
+                "value": "4"
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "JUMPDEST",
+                "source": 0
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "CALLVALUE",
+                "source": 0
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "DUP1",
+                "source": 0
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "ISZERO",
+                "source": 0
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "PUSH [tag]",
+                "source": 0,
+                "value": "12"
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "JUMPI",
+                "source": 0
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "PUSH",
+                "source": 0,
+                "value": "0"
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "DUP1",
+                "source": 0
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "REVERT",
+                "source": 0
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "tag",
+                "source": 0,
+                "value": "12"
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "JUMPDEST",
+                "source": 0
+              },
+              {
+                "begin": -1,
+                "end": -1,
+                "name": "POP",
+                "source": -1
+              },
+              {
+                "begin": 259,
+                "end": 266,
+                "name": "PUSH",
+                "source": 0,
+                "value": "0"
+              },
+              {
+                "begin": 286,
+                "end": 291,
+                "name": "SLOAD",
+                "source": 0
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "PUSH",
+                "source": 0,
+                "value": "40"
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "DUP1",
+                "source": 0
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "MLOAD",
+                "source": 0
+              },
+              {
+                "begin": -1,
+                "end": -1,
+                "name": "PUSH",
+                "source": -1,
+                "value": "1"
+              },
+              {
+                "begin": -1,
+                "end": -1,
+                "name": "PUSH",
+                "source": -1,
+                "value": "1"
+              },
+              {
+                "begin": -1,
+                "end": -1,
+                "name": "PUSH",
+                "source": -1,
+                "value": "A0"
+              },
+              {
+                "begin": -1,
+                "end": -1,
+                "name": "SHL",
+                "source": -1
+              },
+              {
+                "begin": -1,
+                "end": -1,
+                "name": "SUB",
+                "source": -1
+              },
+              {
+                "begin": 286,
+                "end": 291,
+                "name": "SWAP1",
+                "source": 0
+              },
+              {
+                "begin": 286,
+                "end": 291,
+                "name": "SWAP3",
+                "source": 0
+              },
+              {
+                "begin": 286,
+                "end": 291,
+                "name": "AND",
+                "source": 0
+              },
+              {
+                "begin": 160,
+                "end": 211,
+                "name": "DUP3",
+                "source": 1
+              },
+              {
+                "begin": 160,
+                "end": 211,
+                "name": "MSTORE",
+                "source": 1
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "MLOAD",
+                "source": 0
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "SWAP1",
+                "source": 0
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "DUP2",
+                "source": 0
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "SWAP1",
+                "source": 0
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "SUB",
+                "source": 0
+              },
+              {
+                "begin": 148,
+                "end": 150,
+                "name": "PUSH",
+                "source": 1,
+                "value": "20"
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "ADD",
+                "source": 0
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "SWAP1",
+                "source": 0
+              },
+              {
+                "begin": 212,
+                "end": 299,
+                "name": "RETURN",
+                "source": 0
+              },
+              {
+                "begin": 431,
+                "end": 606,
+                "name": "tag",
+                "source": 0,
+                "value": "11"
+              },
+              {
+                "begin": 431,
+                "end": 606,
+                "name": "JUMPDEST",
+                "source": 0
+              },
+              {
+                "begin": 347,
+                "end": 352,
+                "name": "PUSH",
+                "source": 0,
+                "value": "0"
+              },
+              {
+                "begin": 347,
+                "end": 352,
+                "name": "SLOAD",
+                "source": 0
+              },
+              {
+                "begin": -1,
+                "end": -1,
+                "name": "PUSH",
+                "source": -1,
+                "value": "1"
+              },
+              {
+                "begin": -1,
+                "end": -1,
+                "name": "PUSH",
+                "source": -1,
+                "value": "1"
+              },
+              {
+                "begin": -1,
+                "end": -1,
+                "name": "PUSH",
+                "source": -1,
+                "value": "A0"
+              },
+              {
+                "begin": -1,
+                "end": -1,
+                "name": "SHL",
+                "source": -1
+              },
+              {
+                "begin": -1,
+                "end": -1,
+                "name": "SUB",
+                "source": -1
+              },
+              {
+                "begin": 347,
+                "end": 352,
+                "name": "AND",
+                "source": 0
+              },
+              {
+                "begin": 356,
+                "end": 366,
+                "name": "CALLER",
+                "source": 0
+              },
+              {
+                "begin": 347,
+                "end": 366,
+                "name": "EQ",
+                "source": 0
+              },
+              {
+                "begin": 339,
+                "end": 403,
+                "name": "PUSH [tag]",
+                "source": 0,
+                "value": "23"
+              },
+              {
+                "begin": 339,
+                "end": 403,
+                "name": "JUMPI",
+                "source": 0
+              },
+              {
+                "begin": 339,
+                "end": 403,
+                "name": "PUSH",
+                "source": 0,
+                "value": "40"
+              },
+              {
+                "begin": 339,
+                "end": 403,
+                "name": "MLOAD",
+                "source": 0
+              },
+              {
+                "begin": -1,
+                "end": -1,
+                "name": "PUSH",
+                "source": -1,
+                "value": "461BCD"
+              },
+              {
+                "begin": -1,
+                "end": -1,
+                "name": "PUSH",
+                "source": -1,
+                "value": "E5"
+              },
+              {
+                "begin": -1,
+                "end": -1,
+                "name": "SHL",
+                "source": -1
+              },
+              {
+                "begin": 339,
+                "end": 403,
+                "name": "DUP2",
+                "source": 0
+              },
+              {
+                "begin": 339,
+                "end": 403,
+                "name": "MSTORE",
+                "source": 0
+              },
+              {
+                "begin": 424,
+                "end": 426,
+                "name": "PUSH",
+                "source": 1,
+                "value": "20"
+              },
+              {
+                "begin": 339,
+                "end": 403,
+                "name": "PUSH",
+                "source": 0,
+                "value": "4"
+              },
+              {
+                "begin": 339,
+                "end": 403,
+                "name": "DUP3",
+                "source": 0
+              },
+              {
+                "begin": 339,
+                "end": 403,
+                "name": "ADD",
+                "source": 0
+              },
+              {
+                "begin": 406,
+                "end": 427,
+                "name": "DUP2",
+                "source": 1
+              },
+              {
+                "begin": 406,
+                "end": 427,
+                "name": "SWAP1",
+                "source": 1
+              },
+              {
+                "begin": 406,
+                "end": 427,
+                "name": "MSTORE",
+                "source": 1
+              },
+              {
+                "begin": 443,
+                "end": 461,
+                "name": "PUSH",
+                "source": 1,
+                "value": "24"
+              },
+              {
+                "begin": 443,
+                "end": 461,
+                "name": "DUP3",
+                "source": 1
+              },
+              {
+                "begin": 443,
+                "end": 461,
+                "name": "ADD",
+                "source": 1
+              },
+              {
+                "begin": 436,
+                "end": 466,
+                "name": "MSTORE",
+                "source": 1
+              },
+              {
+                "begin": 502,
+                "end": 536,
+                "name": "PUSH",
+                "source": 1,
+                "value": "4F776E61626C653A2063616C6C6572206973206E6F7420746865206F776E6572"
+              },
+              {
+                "begin": 482,
+                "end": 500,
+                "name": "PUSH",
+                "source": 1,
+                "value": "44"
+              },
+              {
+                "begin": 482,
+                "end": 500,
+                "name": "DUP3",
+                "source": 1
+              },
+              {
+                "begin": 482,
+                "end": 500,
+                "name": "ADD",
+                "source": 1
+              },
+              {
+                "begin": 475,
+                "end": 537,
+                "name": "MSTORE",
+                "source": 1
+              },
+              {
+                "begin": 554,
+                "end": 572,
+                "name": "PUSH",
+                "source": 1,
+                "value": "64"
+              },
+              {
+                "begin": 554,
+                "end": 572,
+                "name": "ADD",
+                "source": 1
+              },
+              {
+                "begin": 339,
+                "end": 403,
+                "name": "tag",
+                "source": 0,
+                "value": "24"
+              },
+              {
+                "begin": 339,
+                "end": 403,
+                "name": "JUMPDEST",
+                "source": 0
+              },
+              {
+                "begin": 339,
+                "end": 403,
+                "name": "PUSH",
+                "source": 0,
+                "value": "40"
+              },
+              {
+                "begin": 339,
+                "end": 403,
+                "name": "MLOAD",
+                "source": 0
+              },
+              {
+                "begin": 339,
+                "end": 403,
+                "name": "DUP1",
+                "source": 0
+              },
+              {
+                "begin": 339,
+                "end": 403,
+                "name": "SWAP2",
+                "source": 0
+              },
+              {
+                "begin": 339,
+                "end": 403,
+                "name": "SUB",
+                "source": 0
+              },
+              {
+                "begin": 339,
+                "end": 403,
+                "name": "SWAP1",
+                "source": 0
+              },
+              {
+                "begin": 339,
+                "end": 403,
+                "name": "REVERT",
+                "source": 0
+              },
+              {
+                "begin": 339,
+                "end": 403,
+                "name": "tag",
+                "source": 0,
+                "value": "23"
+              },
+              {
+                "begin": 339,
+                "end": 403,
+                "name": "JUMPDEST",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "PUSH",
+                "source": 0,
+                "value": "40"
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "name": "MLOAD",
+                "source": 0
+              },
+              {
+                "begin": 486,
+                "end": 498,
+                "modifierDepth": 1,
+                "name": "PUSH",
+                "source": 0,
+                "value": "0"
+              },
+              {
+                "begin": 486,
+                "end": 498,
+                "name": "SWAP1",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 514,
+                "modifierDepth": 1,
+                "name": "CALLER",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 514,
+                "name": "SWAP1",
+                "source": 0
+              },
+              {
+                "begin": 527,
+                "end": 548,
+                "modifierDepth": 1,
+                "name": "SELFBALANCE",
+                "source": 0
+              },
+              {
+                "begin": 527,
+                "end": 548,
+                "name": "SWAP1",
+                "source": 0
+              },
+              {
+                "begin": 486,
+                "end": 498,
+                "name": "DUP4",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "name": "DUP2",
+                "source": 0
+              },
+              {
+                "begin": 486,
+                "end": 498,
+                "name": "DUP2",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "name": "DUP2",
+                "source": 0
+              },
+              {
+                "begin": 527,
+                "end": 548,
+                "name": "DUP6",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 514,
+                "name": "DUP8",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "GAS",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "CALL",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "SWAP3",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "POP",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "POP",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "POP",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "RETURNDATASIZE",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "DUP1",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "PUSH",
+                "source": 0,
+                "value": "0"
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "DUP2",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "EQ",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "PUSH [tag]",
+                "source": 0,
+                "value": "31"
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "JUMPI",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "PUSH",
+                "source": 0,
+                "value": "40"
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "MLOAD",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "SWAP2",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "POP",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "PUSH",
+                "source": 0,
+                "value": "1F"
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "NOT",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "PUSH",
+                "source": 0,
+                "value": "3F"
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "RETURNDATASIZE",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "ADD",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "AND",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "DUP3",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "ADD",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "PUSH",
+                "source": 0,
+                "value": "40"
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "MSTORE",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "RETURNDATASIZE",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "DUP3",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "MSTORE",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "RETURNDATASIZE",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "PUSH",
+                "source": 0,
+                "value": "0"
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "PUSH",
+                "source": 0,
+                "value": "20"
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "DUP5",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "ADD",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "RETURNDATACOPY",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "PUSH [tag]",
+                "source": 0,
+                "value": "30"
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "JUMP",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "tag",
+                "source": 0,
+                "value": "31"
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "JUMPDEST",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "PUSH",
+                "source": 0,
+                "value": "60"
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "SWAP2",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "POP",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "tag",
+                "source": 0,
+                "value": "30"
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "JUMPDEST",
+                "source": 0
+              },
+              {
+                "begin": 504,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "POP",
+                "source": 0
+              },
+              {
+                "begin": 485,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "POP",
+                "source": 0
+              },
+              {
+                "begin": 485,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "SWAP1",
+                "source": 0
+              },
+              {
+                "begin": 485,
+                "end": 553,
+                "modifierDepth": 1,
+                "name": "POP",
+                "source": 0
+              },
+              {
+                "begin": 570,
+                "end": 577,
+                "modifierDepth": 1,
+                "name": "DUP1",
+                "source": 0
+              },
+              {
+                "begin": 562,
+                "end": 598,
+                "modifierDepth": 1,
+                "name": "PUSH [tag]",
+                "source": 0,
+                "value": "32"
+              },
+              {
+                "begin": 562,
+                "end": 598,
+                "modifierDepth": 1,
+                "name": "JUMPI",
+                "source": 0
+              },
+              {
+                "begin": 562,
+                "end": 598,
+                "modifierDepth": 1,
+                "name": "PUSH",
+                "source": 0,
+                "value": "40"
+              },
+              {
+                "begin": 562,
+                "end": 598,
+                "name": "MLOAD",
+                "source": 0
+              },
+              {
+                "begin": -1,
+                "end": -1,
+                "name": "PUSH",
+                "source": -1,
+                "value": "461BCD"
+              },
+              {
+                "begin": -1,
+                "end": -1,
+                "name": "PUSH",
+                "source": -1,
+                "value": "E5"
+              },
+              {
+                "begin": -1,
+                "end": -1,
+                "name": "SHL",
+                "source": -1
+              },
+              {
+                "begin": 562,
+                "end": 598,
+                "name": "DUP2",
+                "source": 0
+              },
+              {
+                "begin": 562,
+                "end": 598,
+                "name": "MSTORE",
+                "source": 0
+              },
+              {
+                "begin": 995,
+                "end": 997,
+                "name": "PUSH",
+                "source": 1,
+                "value": "20"
+              },
+              {
+                "begin": 562,
+                "end": 598,
+                "modifierDepth": 1,
+                "name": "PUSH",
+                "source": 0,
+                "value": "4"
+              },
+              {
+                "begin": 562,
+                "end": 598,
+                "name": "DUP3",
+                "source": 0
+              },
+              {
+                "begin": 562,
+                "end": 598,
+                "modifierDepth": 1,
+                "name": "ADD",
+                "source": 0
+              },
+              {
+                "begin": 977,
+                "end": 998,
+                "name": "MSTORE",
+                "source": 1
+              },
+              {
+                "begin": 1034,
+                "end": 1036,
+                "name": "PUSH",
+                "source": 1,
+                "value": "10"
+              },
+              {
+                "begin": 1014,
+                "end": 1032,
+                "name": "PUSH",
+                "source": 1,
+                "value": "24"
+              },
+              {
+                "begin": 1014,
+                "end": 1032,
+                "name": "DUP3",
+                "source": 1
+              },
+              {
+                "begin": 1014,
+                "end": 1032,
+                "name": "ADD",
+                "source": 1
+              },
+              {
+                "begin": 1007,
+                "end": 1037,
+                "name": "MSTORE",
+                "source": 1
+              },
+              {
+                "begin": -1,
+                "end": -1,
+                "name": "PUSH",
+                "source": -1,
+                "value": "5749544844524157204641494C454421"
+              },
+              {
+                "begin": -1,
+                "end": -1,
+                "name": "PUSH",
+                "source": -1,
+                "value": "80"
+              },
+              {
+                "begin": -1,
+                "end": -1,
+                "name": "SHL",
+                "source": -1
+              },
+              {
+                "begin": 1053,
+                "end": 1071,
+                "name": "PUSH",
+                "source": 1,
+                "value": "44"
+              },
+              {
+                "begin": 1053,
+                "end": 1071,
+                "name": "DUP3",
+                "source": 1
+              },
+              {
+                "begin": 1053,
+                "end": 1071,
+                "name": "ADD",
+                "source": 1
+              },
+              {
+                "begin": 1046,
+                "end": 1092,
+                "name": "MSTORE",
+                "source": 1
+              },
+              {
+                "begin": 1109,
+                "end": 1127,
+                "name": "PUSH",
+                "source": 1,
+                "value": "64"
+              },
+              {
+                "begin": 1109,
+                "end": 1127,
+                "name": "ADD",
+                "source": 1
+              },
+              {
+                "begin": 562,
+                "end": 598,
+                "modifierDepth": 1,
+                "name": "PUSH [tag]",
+                "source": 0,
+                "value": "24"
+              },
+              {
+                "begin": 793,
+                "end": 1133,
+                "name": "JUMP",
+                "source": 1
+              },
+              {
+                "begin": 562,
+                "end": 598,
+                "modifierDepth": 1,
+                "name": "tag",
+                "source": 0,
+                "value": "32"
+              },
+              {
+                "begin": 562,
+                "end": 598,
+                "modifierDepth": 1,
+                "name": "JUMPDEST",
+                "source": 0
+              },
+              {
+                "begin": 476,
+                "end": 606,
+                "modifierDepth": 1,
+                "name": "POP",
+                "source": 0
+              },
+              {
+                "begin": 431,
+                "end": 606,
+                "jumpType": "[out]",
+                "name": "JUMP",
+                "source": 0
+              }
+            ]
+          }
+        },
+        "sourceList":
+        [
+          "/tmp/tmpc949s5w0",
+          "#utility.yul"
+        ]
+      }
+    }
+  },
+  "version": "0.8.19+commit.7dd6d404.Linux.g++"
+}

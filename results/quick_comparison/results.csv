@@ -1,0 +1,4 @@
+contract,approach,wall_time,saved_gas,saved_size,saved_length,solver_time,status
+Example,classical,6.59,21,0,7,5.71,ok
+Example,annealing,11.51,24,1,8,10.66,ok
+Example,qaoa,10.43,24,1,8,9.54,ok

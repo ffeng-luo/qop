@@ -1,0 +1,9 @@
+file,contract,approach,wall_time,saved_gas,saved_size,saved_length,solver_time,blocks_total,blocks_optimized,status
+0x7e75b45a32f5ff934518c12ed7d5dea4b71d5a21,Example,classical,6.577,21,0,7,5.692,15,15,ok
+0x7e75b45a32f5ff934518c12ed7d5dea4b71d5a21,Example,qaoa_cpu,18.333,13,-4,4,104.839,15,15,ok
+0x7e75b45a32f5ff934518c12ed7d5dea4b71d5a21,Example,qaoa_gpu,18.378,13,-4,4,104.934,15,15,ok
+0x7e75b45a32f5ff934518c12ed7d5dea4b71d5a21,Example,anneal_cpu,43.029,13,-4,4,42.093,15,15,ok
+0x7e75b45a32f5ff934518c12ed7d5dea4b71d5a21,Example,anneal_gpu,43.022,13,-4,4,42.093,15,15,ok
+0xb0e06199bd6ce63d271f90eb5b904ec5b1cf6628,GPT,classical,319.069,1237,273,373,310.368,457,457,ok
+0xb0e06199bd6ce63d271f90eb5b904ec5b1cf6628,GPT,qaoa_cpu,796.98,979,168,282,2970.683,457,457,ok
+0xb0e06199bd6ce63d271f90eb5b904ec5b1cf6628,GPT,qaoa_gpu,800.945,979,168,282,2661.628,457,457,ok

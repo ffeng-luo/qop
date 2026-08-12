@@ -1,0 +1,183 @@
+{
+    "init_progr_len": 12,
+    "vars": [
+        "local_7",
+        "local_14",
+        "s(1)",
+        "local_4",
+        "s(0)",
+        "local_10",
+        "s(2)",
+        "s(3)",
+        "s(4)"
+    ],
+    "max_sk_sz": 7,
+    "src_ws": [],
+    "tgt_ws": [
+        "s(3)"
+    ],
+    "user_instrs": [
+        {
+            "id": "i32.add_0",
+            "disasm": "i32.add",
+            "opcode": "6a",
+            "inpt_sk": [
+                "local_14",
+                "s(0)"
+            ],
+            "outpt_sk": [
+                "s(2)"
+            ],
+            "push": false,
+            "commutative": true,
+            "storage": false,
+            "gas": 1,
+            "size": 1
+        },
+        {
+            "id": "i32.ne_0",
+            "disasm": "i32.ne",
+            "opcode": "47",
+            "inpt_sk": [
+                "local_10",
+                "s(2)"
+            ],
+            "outpt_sk": [
+                "s(3)"
+            ],
+            "push": false,
+            "commutative": true,
+            "storage": false,
+            "gas": 1,
+            "size": 1
+        },
+        {
+            "id": "i32.load_1",
+            "disasm": "i32.load",
+            "opcode": "28",
+            "inpt_sk": [
+                "local_4"
+            ],
+            "outpt_sk": [
+                "s(0)"
+            ],
+            "push": false,
+            "commutative": false,
+            "storage": false,
+            "gas": 1,
+            "size": 1
+        },
+        {
+            "id": "i32.const_0",
+            "disasm": "i32.const",
+            "opcode": "41",
+            "inpt_sk": [],
+            "outpt_sk": [
+                "s(4)"
+            ],
+            "push": true,
+            "commutative": false,
+            "storage": false,
+            "value": -4,
+            "gas": 1,
+            "size": 1
+        },
+        {
+            "id": "i32.add_1",
+            "disasm": "i32.add",
+            "opcode": "6a",
+            "inpt_sk": [
+                "s(4)",
+                "local_4"
+            ],
+            "outpt_sk": [
+                "s(1)"
+            ],
+            "push": false,
+            "commutative": true,
+            "storage": false,
+            "gas": 1,
+            "size": 1
+        },
+        {
+            "id": "local.get_0",
+            "disasm": "local.get",
+            "opcode": "20",
+            "inpt_sk": [],
+            "outpt_sk": [
+                "local_10"
+            ],
+            "push": false,
+            "commutative": false,
+            "storage": false,
+            "gas": 1,
+            "size": 1
+        },
+        {
+            "id": "local.get_1",
+            "disasm": "local.get",
+            "opcode": "20",
+            "inpt_sk": [],
+            "outpt_sk": [
+                "local_14"
+            ],
+            "push": false,
+            "commutative": false,
+            "storage": false,
+            "gas": 1,
+            "size": 1
+        }
+    ],
+    "dependencies": [],
+    "original_instrs": "local.get[local_index(4)] i32.load[2,0] local.set[local_index(7)] local.get[local_index(4)] i32.const[-4] i32.add local.set[local_index(4)] local.get[local_index(7)] local.get[local_index(14)] i32.add local.get[local_index(10)] i32.ne",
+    "max_registers_sz": 5,
+    "register_changes": [
+        [
+            "local_4",
+            "s(1)"
+        ],
+        [
+            "local_7",
+            "s(0)"
+        ]
+    ],
+    "rules": "",
+    "original_instrs_with_ids": [
+        "LGET_0",
+        "i32.load_1",
+        "LSET_1",
+        "LGET_0",
+        "i32.const_0",
+        "i32.add_1",
+        "LSET_0",
+        "LGET_1",
+        "local.get_1",
+        "i32.add_0",
+        "local.get_0",
+        "i32.ne_0"
+    ],
+    "block": "isolated",
+    "immediate_dependencies": [
+        [
+            "i32.const_0",
+            "i32.add_1"
+        ],
+        [
+            "local.get_1",
+            "i32.add_0"
+        ],
+        [
+            "local.get_0",
+            "i32.ne_0"
+        ],
+        [
+            "i32.load_1",
+            "i32.add_0"
+        ],
+        [
+            "i32.add_0",
+            "i32.ne_0"
+        ]
+    ],
+    "non_immediate_dependencies": []
+}

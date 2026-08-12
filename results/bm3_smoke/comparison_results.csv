@@ -1,0 +1,16 @@
+file,contract,approach,wall_time,solver_time,status,fallback,initial_gas,saved_gas,saved_size,saved_length,blocks_total,blocks_optimized,blocks_optimal
+0x363c421901B7BDCa0f2a17dA03948D676bE350E4,IERC20,classical_sat,0.69,0.0,optimal,False,0,0,0,0,0,0,0
+0x363c421901B7BDCa0f2a17dA03948D676bE350E4,IERC20,qaoa_cpu,0.686,0.0,optimal,False,0,0,0,0,0,0,0
+0x363c421901B7BDCa0f2a17dA03948D676bE350E4,IERC20,qaoa_gpu,0.684,0.0,optimal,False,0,0,0,0,0,0,0
+0x363c421901B7BDCa0f2a17dA03948D676bE350E4,IERC20,annealing_cpu,0.677,0.0,optimal,False,0,0,0,0,0,0,0
+0x363c421901B7BDCa0f2a17dA03948D676bE350E4,IERC20,annealing_gpu,0.682,0.0,optimal,False,0,0,0,0,0,0,0
+0x363c421901B7BDCa0f2a17dA03948D676bE350E4,MerkleDistributor,classical_sat,62.112,59.88,optimal,False,9911,174,45,58,98,98,93
+0x363c421901B7BDCa0f2a17dA03948D676bE350E4,MerkleDistributor,qaoa_cpu,161.035,724.06,optimal,False,9911,113,18,36,98,98,0
+0x363c421901B7BDCa0f2a17dA03948D676bE350E4,MerkleDistributor,qaoa_gpu,162.779,610.736,optimal,False,9911,113,18,36,98,98,0
+0x363c421901B7BDCa0f2a17dA03948D676bE350E4,MerkleDistributor,annealing_cpu,274.454,272.025,optimal,False,9911,113,18,36,98,98,0
+0x363c421901B7BDCa0f2a17dA03948D676bE350E4,MerkleDistributor,annealing_gpu,274.457,271.947,optimal,False,9911,113,18,36,98,98,0
+0x363c421901B7BDCa0f2a17dA03948D676bE350E4,MerkleProof,classical_sat,0.971,0.187,optimal,False,115,0,-2,0,5,5,5
+0x363c421901B7BDCa0f2a17dA03948D676bE350E4,MerkleProof,qaoa_cpu,4.048,32.3,optimal,False,115,0,-2,0,5,5,0
+0x363c421901B7BDCa0f2a17dA03948D676bE350E4,MerkleProof,qaoa_gpu,3.921,32.256,optimal,False,115,0,-2,0,5,5,0
+0x363c421901B7BDCa0f2a17dA03948D676bE350E4,MerkleProof,annealing_cpu,20.831,20.04,optimal,False,115,0,-2,0,5,5,0
+0x363c421901B7BDCa0f2a17dA03948D676bE350E4,MerkleProof,annealing_gpu,20.835,20.038,optimal,False,115,0,-2,0,5,5,0
